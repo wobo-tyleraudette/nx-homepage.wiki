@@ -4,37 +4,38 @@
 * Libs contain services, components, modules, utilities, etc. They have well-defined public API.
 * A typical Nx workspace has many more libs than apps, so pay especially careful attention to the organization of the libs directory.
 
-## Scope (Where a library lives, who owns it)
-* It's a good convention to put applications-specific libraries into the directory matching the application name. This provides enough organization for small to mid-size applications.
+## File structure overview
+* Notice that the app folders are extremely lightweight, almost all logic lives in libs
+* See the specific wiki pages for library details & data flows
 ```
-nx-homepage/
-├── apps/
-│   ├── api-nest/
-│   ├── webapp-react/
-│   └── webapp-react-e2e/
-├── libs/
-│   ├── api-nest/
-│   │    ├── registration/
-│   │    │   ├── feature-main/
-│   │    │   ├── feature-login/
-│   │    │   ├── ui-form/
-│   │    │   └── utils-testing/
-│   │    ├── search/
-│   │    │   ├── feature-results/
-│   │    │   └── utils-testing/
-│   │    └── shared/
-│   │        └── ui/
-│   ├── webapp-react/
-│   │    ├── registration/
-│   │    │   ├── feature-main/
-│   │    │   ├── feature-login/
-│   │    │   ├── ui-form/
-│   │    │   └── utils-testing/
-|   └── shared/
-│       ├── ui/
-│       └── utils-testing/
-├── tools/
-├── nx.json
-├── package.json
-└── tsconfig.base.json
+📦apps
+ ┣ 📂homepage-app
+ ┃ ┣ 📂src
+ ┃ ┃ ┣ 📂app
+ ┃ ┃ ┃ ┣ 📜app.module.scss
+ ┃ ┃ ┃ ┣ 📜app.spec.tsx
+ ┃ ┃ ┃ ┣ 📜app.tsx
+ ┃ ┃ ┃ ┗ 📜nx-welcome.tsx
+ ┃ ┃ ┣ 📜index.html
+ ┃ ┃ ┣ 📜main.tsx
+ ┃ ┃ ┣ 📜polyfills.ts
+ ┃ ┃ ┗ 📜styles.scss
+ ┣ 📂homepage-app-e2e
+ ┣ 📂homepage-bff
+ ┃ ┣ 📂src
+ ┃ ┃ ┣ 📂app
+ ┃ ┃ ┃ ┣ 📜app.controller.spec.ts
+ ┃ ┃ ┃ ┣ 📜app.controller.ts
+ ┃ ┃ ┃ ┣ 📜app.module.ts
+ ┃ ┃ ┃ ┣ 📜app.service.spec.ts
+ ┃ ┃ ┃ ┗ 📜app.service.ts
+ ┃ ┃ ┗ 📜main.ts
+📦libs
+ ┣ 📂api #modules which handle external requests (used by homepage-bff)
+ ┣ 📂data #db access (used by homepage-bff)
+ ┣ 📂models #data models (shared)
+ ┣ 📂interfaces #interfaces (shared)
+ ┣ 📂store # redux store (used by homepage-app)
+ ┣ 📂ui # react components (used by homepage-app)
+ ┣ 📂utilities (shared)
 ```
