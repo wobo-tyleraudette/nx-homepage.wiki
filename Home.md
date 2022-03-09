@@ -1,3 +1,5 @@
+# Local Setup 
+See [getting started](https://github.com/wobo-tyleraudette/nx-homepage/wiki/Getting-Started) to get you apps up and running
 # Code Organization & Naming Conventions
 ## Apps and Libs
 * Apps configure dependency injection and wire up libraries. They should not contain any components, services, or business logic.
@@ -6,7 +8,7 @@
 
 ## File structure overview
 * Notice that the app folders are extremely lightweight, almost all logic lives in libs
-* See the specific wiki pages for library details & data flows
+* See the specific [libraries page](https://github.com/wobo-tyleraudette/nx-homepage/wiki/Libraries) for details & data flows
 ```
 📦apps
  ┣ 📂homepage-app
