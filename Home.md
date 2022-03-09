@@ -1,7 +1,7 @@
 # Code Organization & Naming Conventions
 ## Apps and Libs
 * Apps configure dependency injection and wire up libraries. They should not contain any components, services, or business logic.
-* Libs contain services, components, utilities, etc. They have well-defined public API.
+* Libs contain services, components, modules, utilities, etc. They have well-defined public API.
 * A typical Nx workspace has many more libs than apps, so pay especially careful attention to the organization of the libs directory.
 
 ## Scope (Where a library lives, who owns it)
