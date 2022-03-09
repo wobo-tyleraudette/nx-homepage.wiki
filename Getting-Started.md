@@ -1,7 +1,12 @@
+## Prerequisites
+* Install the nx-cli globally `npm install -g nx`.
+* From the project root run `npm i` This will install all dependencies for all applications.
 
-## Development server
+## Running the application
 
-Run `nx serve my-app` for a dev server. Navigate to http://localhost:4200/. The app will automatically reload if you change any of the source files.
+Run `nx serve homepage-app` to start the app locally on http://localhost:4200/. The app will automatically reload if you change any of the source files.
+
+Run `nx serve homepage-bff` to start the api locally on http://localhost:3333/. The app will automatically reload if you change any of the source files.
 
 Run `nx run-many --target=serve --projects=homepage-app,homepage-bff` to run both applications
 
