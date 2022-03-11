@@ -23,7 +23,7 @@ See [getting started](https://github.com/wobo-tyleraudette/nx-homepage/wiki/Gett
  ┃ ┃ ┣ 📜polyfills.ts
  ┃ ┃ ┗ 📜styles.scss
  ┣ 📂homepage-app-e2e
- ┣ 📂homepage-bff
+ ┣ 📂homepage-api
  ┃ ┣ 📂src
  ┃ ┃ ┣ 📂app
  ┃ ┃ ┃ ┣ 📜app.controller.spec.ts
@@ -33,8 +33,8 @@ See [getting started](https://github.com/wobo-tyleraudette/nx-homepage/wiki/Gett
  ┃ ┃ ┃ ┗ 📜app.service.ts
  ┃ ┃ ┗ 📜main.ts
 📦libs
- ┣ 📂api #modules which handle external requests (used by homepage-bff)
- ┣ 📂data #db access (used by homepage-bff)
+ ┣ 📂api #modules which handle external requests (used by homepage-api)
+ ┣ 📂data #db access (used by homepage-api)
  ┣ 📂models #data models (shared)
  ┣ 📂interfaces #interfaces (shared)
  ┣ 📂store # redux store (used by homepage-app)
