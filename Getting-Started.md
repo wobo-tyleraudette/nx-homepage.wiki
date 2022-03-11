@@ -7,9 +7,9 @@
 
 Run `nx serve homepage-app` to start the app locally on http://localhost:4200/. The app will automatically reload if you change any of the source files.
 
-Run `nx serve homepage-bff` to start the api locally on http://localhost:3333/. The app will automatically reload if you change any of the source files.
+Run `nx serve homepage-api` to start the api locally on http://localhost:3333/. The app will automatically reload if you change any of the source files.
 
-Run `nx run-many --target=serve --projects=homepage-app,homepage-bff` to run both applications
+Run `nx run-many --target=serve --projects=homepage-app,homepage-api` to run both applications
 
 ## Build
 
