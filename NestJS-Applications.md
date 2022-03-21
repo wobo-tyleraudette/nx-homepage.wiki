@@ -5,6 +5,24 @@ These application are built using [NestJS Modules](https://docs.nestjs.com/modul
 * The @Module() decorator takes a single object { controllers, providers, imports, exports } whose properties describe the module.
 
 ### Example file structure
+## App
+```
+📦homepage-api
+ ┣ 📂src
+ ┃ ┣ 📂app
+ ┃ ┃ ┣ 📜app.controller.spec.ts
+ ┃ ┃ ┣ 📜app.controller.ts
+ ┃ ┃ ┣ 📜app.module.ts
+ ┃ ┃ ┣ 📜app.service.spec.ts
+ ┃ ┃ ┗ 📜app.service.ts
+ ┃ ┣ 📂assets
+ ┃ ┃ ┗ 📜.gitkeep
+ ┃ ┣ 📂config
+ ┃ ┃ ┣ 📜config.ts
+ ┃ ┃ ┗ 📜secrets.service.ts
+ ┃ ┗ 📜main.ts
+```
+## Libraries
 ```
 📦libs
  ┣ 📂api
