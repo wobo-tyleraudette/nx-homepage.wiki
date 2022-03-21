@@ -37,7 +37,7 @@ See [getting started](https://github.com/wobo-tyleraudette/nx-homepage/wiki/Gett
  ┣ 📂data #db access (used by homepage-api)
  ┣ 📂models #data models (shared)
  ┣ 📂interfaces #interfaces (shared)
- ┣ 📂store # redux store (used by homepage-app)
- ┣ 📂ui # react components (used by homepage-app)
- ┣ 📂utilities (shared)
+ ┣ 📂store #redux store (used by homepage-app)
+ ┣ 📂ui #react components (used by homepage-app)
+ ┣ 📂utilities #(shared)
 ```
