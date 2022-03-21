@@ -3,7 +3,7 @@
 ### Multi Repo
 | Pros  | Cons |
 | ------------- | ------------- |
-| Sepertion of concerns | No ability to share code without publishes packages  |
+| Separtion of concerns | No ability to share code without publishes packages  |
 | Cleaner git logs  | Unable to complete "vertical slice" stories  |
 ### Mono Repo
 | Pros  | Cons |
