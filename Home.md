@@ -1,5 +1,7 @@
 # Local Setup 
 See [getting started](https://github.com/wobo-tyleraudette/nx-homepage/wiki/Getting-Started) to get you apps up and running
+# Generators:
+See [Generators](https://github.com/wobo-tyleraudette/nx-homepage/wiki/Generators) to quickly create components, stores, etc.
 # Code Organization & Naming Conventions
 ## Apps and Libs
 * Apps configure dependency injection and wire up libraries. They should not contain any components, services, or business logic.
