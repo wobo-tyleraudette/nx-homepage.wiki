@@ -1,4 +1,7 @@
 ## Multi vs Mono Repo for frontend and backend
+* _I wan't to note that this will not be a "true" mono repo (at least to start), but rather a shared repository between our front and back end.  If we do decide to utilize [NX](https://nx.dev/) then we absolutely go the mono way. If not we can explore multi repo._
+
+**Companies that currently use mono repos:** Facebook, google, Uber, twitter, netflix.
 
 ### Multi Repo
 | Pros  | Cons |
