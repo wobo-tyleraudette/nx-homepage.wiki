@@ -27,3 +27,7 @@
 * Can be difficult to implement unsupported tech
 * Short learning curve for devs
 * Counter intuitive architecture 
+
+_I wan't to note that this will not be a "true" mono repo (at least to start), but rather a shared repository between our front and back end._ 
+
+**Companies that currently use mono repos**: Facebook, google, Uber, twitter, netflix.
