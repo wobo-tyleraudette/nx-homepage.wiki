@@ -31,3 +31,15 @@
 _I wan't to note that this will not be a "true" mono repo (at least to start), but rather a shared repository between our front and back end._ 
 
 **Companies that currently use mono repos**: Facebook, google, Uber, twitter, netflix.
+
+## Other supported tech
+* React
+* StoryBook
+* Jest
+* Cypress
+* Nest.js
+* Express
+* TypeScript
+* VSCode
+* GraphQL
+* Socket.IO
