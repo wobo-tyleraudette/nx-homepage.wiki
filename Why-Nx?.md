@@ -1,7 +1,12 @@
+## What is it?
+* Nx is a build system with first class monorepo support and powerful integrations.
+* Nx can be as simple, or as extensible as we want it to be
+
 ## Code Consistency & Standards
 * Generators create consistent code across applications
 * Mono-repo structure allows easy sharing of code, including between front and back end
 * Single set of dependencies (one package.json file)
+* [Enterprise Standards](https://nx.dev/guides/monorepo-nx-enterprise)
 * Shared config throughout the entire project
   * eslint
   * prettier
@@ -22,6 +27,9 @@
 ## Azure Pipeline Integration
 * Out of the box [pipeline integration](https://nx.dev/ci/monorepo-ci-azure)
   * easily split applications & only rebuild affected code
+
+## Github Actions
+* Easily split code and implement [custom github actions](https://nx.dev/ci/monorepo-ci-github-actions)
 
 ## Downsides 
 * Can be difficult to implement unsupported tech
