@@ -20,6 +20,8 @@
 * Only rebuild & tests new code
 
 ## Azure Pipeline Integration
+* Out of the box [pipeline integration](https://nx.dev/ci/monorepo-ci-azure)
+  * easily split applications & only rebuild affected code
 
 ## Downsides 
 * Can be difficult to implement unsupported tech
