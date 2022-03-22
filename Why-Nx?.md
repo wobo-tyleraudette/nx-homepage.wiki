@@ -12,7 +12,7 @@
 * Nx allows supports [library publishing](https://nx.dev/structure/buildable-and-publishable-libraries) out of the box
   * Nx is similar to lerna in some ways - but is focused on applications, rather than packages, & gives us way more out of the box.
 
-## Speeds Up Velocity
+## Developer Velocity
 * Nx gives all the tools for devs to quickly contribute to any project
   * Generators
   * Auto generate test files (e2e & unit)
