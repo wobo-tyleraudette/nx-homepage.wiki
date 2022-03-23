@@ -2,6 +2,10 @@
 * Nx is a build system with first class monorepo support and powerful integrations.
 * Nx can be as simple, or as extensible as we want it to be
 
+_I wan't to note that this will not be a "true" mono repo, but rather a shared repository between our front and back end. That we can easily expand on going forward._ 
+
+**Companies that currently use mono repos**: Facebook, google, Uber, twitter, netflix.
+
 ## Code Consistency & Standards
 * Generators create consistent code across applications
 * Mono-repo structure allows easy sharing of code, including between front and back end
@@ -35,10 +39,6 @@
 * Can be difficult to implement unsupported tech
 * Short learning curve for devs
 * Counter intuitive architecture 
-
-_I wan't to note that this will not be a "true" mono repo (at least to start), but rather a shared repository between our front and back end._ 
-
-**Companies that currently use mono repos**: Facebook, google, Uber, twitter, netflix.
 
 ## Outstanding Questions:
 * [NX Cloud](https://nx.app/?utm_source=nx.dev&__hstc=221401095.b2e554c4e365b2751d2040d4941f926f.1645202594091.1647895159590.1647962548501.30&__hssc=221401095.1.1647962548501&__hsfp=4200062774)
