@@ -53,16 +53,16 @@ _I wan't to note that this will not be a "true" mono repo, but rather a shared r
   * Flat pricing is available, as well as data limits for predictable pricing.
   * There are 3 versions of nx cloud:
     1. Nx Cloud
-      * free for up to 500 hours saved per month
-      * $1 per additional hour
+        * free for up to 500 hours saved per month
+        * $1 per additional hour
     2. NX Private Cloud
-      * docker image that can be deployed to your cloud - rather than hosted by Nx
-      * $1 per hour saved
+        * docker image that can be deployed to your cloud - rather than hosted by Nx
+        * $1 per hour saved
     2. NX Enterprise
-      * docker image that can be deployed to your cloud - rather than hosted by Nx
-      * No external api calls
-      * Support, consulting, and other tools
-      * Price tbd
+        * docker image that can be deployed to your cloud - rather than hosted by Nx
+        * No external api calls
+        * Support, consulting, and other tools
+        * Price tbd
 * **Personal Recommendation:** Nx cloud is not necessary for small to mid size projects. If we get to a point with 10+ applications in our monorepo we _might_ want to implement it.
 
 ## Other supported tech
