@@ -35,14 +35,6 @@ See [Generators](https://github.com/wobo-tyleraudette/nx-homepage/wiki/Generator
  ┃ ┃ ┃ ┗ 📜app.service.ts
  ┃ ┃ ┗ 📜main.ts
 📦libs
- ┣ 📂api 
- ┣ 📂data #db access (used by homepage-api)
- ┣ 📂models #data models (shared)
- ┣ 📂interfaces #interfaces (shared)
- ┣ 📂store #redux store (used by homepage-app)
- ┣ 📂ui #react components (used by homepage-app)
- ┣ 📂utilities #(shared)
-📦libs
  ┣ 📂homepage-api #code only used by homepage-api
  ┃ ┣ 📂api #modules which handle http requests
  ┃ ┗ 📂data #db access
