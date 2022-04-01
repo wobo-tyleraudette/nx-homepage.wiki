@@ -1,7 +1,7 @@
 ## Modules
 These application are built using [NestJS Modules](https://docs.nestjs.com/modules)
 * Each app has a single `app.module.ts` file where it's dependencies are injected
-* All other modules live under `libs/api` for external requests & `libs/data` for db queries.
+* All other modules live under `libs/homepage-api/api` for external requests & `libs/homepage-api/data` for db queries.
 * The @Module() decorator takes a single object { controllers, providers, imports, exports } whose properties describe the module.
 
 ### Example file structure
