@@ -25,16 +25,19 @@ These application are built using [NestJS Modules](https://docs.nestjs.com/modul
 ## Libraries
 ```
 📦libs
- ┣ 📂api
- ┃ ┣ 📂src
- ┃ ┃ ┣ 📂lib
- ┃ ┃ ┃ ┣ 📂user
- ┃ ┃ ┃ ┃ ┣ 📜user.controller.spec.ts
- ┃ ┃ ┃ ┃ ┣ 📜user.controller.ts
- ┃ ┃ ┃ ┃ ┣ 📜user.module.ts
- ┃ ┃ ┃ ┃ ┣ 📜user.service.spec.ts
- ┃ ┃ ┃ ┃ ┣ 📜user.service.ts
- ┃ ┃ ┃ ┃ ┗ 📜user.transform.ts
+ ┣ 📂homepage-api
+ ┃ ┣ 📂api
+ ┃ ┃ ┣ 📂src
+ ┃ ┃ ┃ ┣ 📂lib
+ ┃ ┃ ┃ ┃ ┣ 📂user
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜index.ts
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜user.controller.spec.ts
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜user.controller.ts
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜user.module.ts
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜user.service.spec.ts
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜user.service.ts
+ ┃ ┃ ┃ ┃ ┃ ┗ 📜user.transform.ts
+ ┃ ┃ ┃ ┗ 📜index.ts
 ```
 ### Controllers
 * The entry point into the application, and define the api routes.
