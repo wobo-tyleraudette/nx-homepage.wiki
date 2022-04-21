@@ -1,6 +1,12 @@
 ## Prerequisites
 * Install the nx-cli globally `npm install -g nx`.
 * Install the [nx console](https://marketplace.visualstudio.com/items?itemName=nrwl.angular-console) for vs-code.
+* You have a .npmrc file located in your used file with the following:
+```
+//npm.pkg.github.com/:_authToken=${YOUR_TOKEN}
+@workboard:registry=https://npm.pkg.github.com
+```
+
 * From the project root run `npm i` This will install all dependencies for all applications.
 
 ## Running the application
