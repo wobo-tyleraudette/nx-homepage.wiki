@@ -8,6 +8,10 @@
 ```
 
 * From the project root run `npm i` This will install all dependencies for all applications.
+* Create a `.env.local` file under `apps/homepage-app` withe the following values:
+```
+NX_HOMEPAGE_API_PROXY_URL='http://local.myworkboard.com/wb/vnext/homepage/api/'
+```
 
 ## Running the application
 
